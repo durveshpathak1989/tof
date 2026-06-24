@@ -1,5 +1,9 @@
 # Test Quad ToF Library
 
+## Explain It Simply
+
+This module reads a tiny distance sensor. It can help the drone know how far it is from the ground when it is close to the ground.
+
 `ToFSensor` reads a VL53L4CX time-of-flight range sensor on the shared I2C bus. It is intended for low-altitude sensing and future altitude-hold experiments.
 
 ## Pin Map

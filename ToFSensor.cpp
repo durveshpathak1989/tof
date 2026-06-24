@@ -1,5 +1,5 @@
 #include "ToFSensor.h"
-#include "DebugConfig.h"
+#include "../DebugConfig/DebugConfig.h"
 
 ToFSensor tofSensor(Wire);
 
