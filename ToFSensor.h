@@ -1,4 +1,11 @@
 /*
+ * Name: ToFSensor.h
+ * Use: Declaration for the optional VL53L4CX time-of-flight distance sensor.
+ * Version: 4.0.0
+ * Created by: Durvesh Pathak dp676@cornell.edu
+ */
+
+/*
   ToFSensor.h
   Optional Adafruit VL53L4CX wrapper for the shared I2C bus used by BMP280.
 

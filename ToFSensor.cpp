@@ -1,3 +1,10 @@
+/*
+ * Name: ToFSensor.cpp
+ * Use: Implementation of the optional VL53L4CX time-of-flight distance sensor.
+ * Version: 4.0.0
+ * Created by: Durvesh Pathak dp676@cornell.edu
+ */
+
 #include "ToFSensor.h"
 #include "../DebugConfig/DebugConfig.h"
 
