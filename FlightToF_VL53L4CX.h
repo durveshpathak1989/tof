@@ -2,7 +2,7 @@
 
 #include <Arduino.h>
 #include <Wire.h>
-#include <vl53l4cx_class.h>
+#include "vl53l4cx_class.h"
 
 /*
  * FlightToF_VL53L4CX
@@ -30,6 +30,19 @@ struct FlightToFReading {
     float ambientMcps = 0.0f;
 
     uint32_t lastUpdateMs = 0;
+};
+
+class FlightVL53L4CXDriver : public VL53L4CX {
+public:
+    FlightVL53L4CXDriver(TwoWire* wire, int xshutPin)
+        : VL53L4CX(wire, xshutPin)
+    {
+    }
+
+    int setInterMeasurementPeriodMs(uint32_t periodMs)
+    {
+        return VL53L4CX_set_inter_measurement_period_ms(Dev, periodMs);
+    }
 };
 
 class FlightToF_VL53L4CX {
@@ -81,7 +94,7 @@ private:
     TwoWire* _wire = nullptr;
     int _xshutPin = -1;
 
-    VL53L4CX _sensor;
+    FlightVL53L4CXDriver _sensor;
     FlightToFReading _reading;
 
     bool _initialized = false;

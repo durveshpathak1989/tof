@@ -65,7 +65,7 @@ bool FlightToF_VL53L4CX::begin(uint8_t stAddress,
      * - timingBudgetUs = 20000 us
      * - interMeasurementMs = 25 ms
      */
-    status = _sensor.VL53L4CX_SetInterMeasurementPeriodMilliSeconds(interMeasurementMs);
+    status = _sensor.setInterMeasurementPeriodMs(interMeasurementMs);
     if (status != 0) {
         return false;
     }
